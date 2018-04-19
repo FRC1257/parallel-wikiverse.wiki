@@ -10,3 +10,5 @@ Our primary activity is competing in the FIRST Robotics Competition. Over the ye
 * In [Power Racing](http://www.powerracingseries.org/), we have $500 to modify children's ride-on toys and race them against competitors ranging from other high schools to professional engineers.
 * We've had our own internal combat robotics challenge
 * We do outreach in our community, both for STEM and non-STEM areas.
+
+## Historical Awards
