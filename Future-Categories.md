@@ -1,4 +1,4 @@
-# Future categories
+This is a list of pages/categories we want to add
 
 * Team organization
 * Team history (break into seasons, include robot details)
