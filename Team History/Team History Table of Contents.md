@@ -1,5 +1,3 @@
-# Team History Table of Contents
-
 ## [Competition History](Competition History.md)
 
 ## Useful Links
