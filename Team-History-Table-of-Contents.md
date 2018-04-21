@@ -1,4 +1,4 @@
-## [Competition History](Competition History.md)
+## [[Competition History]]
 
 ## Useful Links
 * [Team Website](http://team1257.org/)
