@@ -1,6 +1,6 @@
 # Team History Table of Contents
 
-## [Competition History](Team History\Competition History.md)
+## [Competition History](Competition History.md)
 
 ## Useful Links
 * [Team Website](http://team1257.org/)
