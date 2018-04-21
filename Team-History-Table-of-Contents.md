@@ -1,4 +1,6 @@
-## [Competition History](Competition History.md)
+## [[Competition History]]
+
+## [[Mentor History]]
 
 ## Useful Links
 * [Team Website](http://team1257.org/)
