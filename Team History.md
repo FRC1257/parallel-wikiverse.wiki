@@ -114,6 +114,7 @@
 * **Events:**
   * NYC Regional
     * Rank 56 2-3-3
+* **Robot:** YOLO
 
 ## [2010 (Breakaway)](https://www.thebluealliance.com/team/1257/2010)
 * **Overall Performance:** 1-7-1
