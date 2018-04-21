@@ -1,3 +1,10 @@
+## [Overall](https://www.thebluealliance.com/team/1257/history)
+* [Team Website](http://team1257.org/)
+* [Team TBA](https://www.thebluealliance.com/team/1257)
+* [Team History Book](https://docs.google.com/document/d/1pzYd5_HWVAwIaW94ICFt8tGUf6h5eKURLRVTS6Asepk/edit?usp=sharing)
+
+* Blue Banners: 3
+
 ## [2018 (Power Up)](https://www.thebluealliance.com/team/1257/2018)
 * **Overall Performance:** Rank 38 23-20-0
 * **Events:**
@@ -99,6 +106,8 @@
     * Industrial Safety Award
   * Bridgewater-Raritan
     * Rank 42 3-9-0
+* **Robot:**
+  ![alt-text](http://team1257.org/img/robots/2013_hanging.jpg)
 
 ## [2012 (Rebound Rumble)](https://www.thebluealliance.com/team/1257/2012)
 * **Overall Performance:** Rank 75 9-16-1
@@ -108,6 +117,8 @@
   * Mt. Olive
     * Rank 26 4-9-1
     * Quarterfinalist
+* **Robot:**
+  ![alt-text](http://team1257.org/img/robots/2012_bot.jpg)
 
 ## [2011 (Logomotion)](https://www.thebluealliance.com/team/1257/2011)
 * **Overall Performance:** Rank 56 2-3-3
@@ -115,6 +126,7 @@
   * NYC Regional
     * Rank 56 2-3-3
 * **Robot:** YOLO
+  ![alt-text](http://team1257.org/img/robots/2011_robot.jpg)
 
 ## [2010 (Breakaway)](https://www.thebluealliance.com/team/1257/2010)
 * **Overall Performance:** 1-7-1
