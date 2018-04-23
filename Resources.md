@@ -26,6 +26,8 @@
 
 [VEX Motor Information](http://motors.vex.com/)
 
+[Rollertube & Polycord Belt Tutorial (1678)](https://www.youtube.com/watch?v=fYKsIe-yMrA)
+
 ## Strategic Design
 
 [Effective FIRST Strategies (Team 1114 & Karthik Kanagasabapathy)](https://www.youtube.com/watch?v=sJOfH-lomEQ)
