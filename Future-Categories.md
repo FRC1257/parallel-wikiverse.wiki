@@ -6,7 +6,7 @@ This is a list of pages/categories we want to add
 * Policies & Procedures
 * Team documents (business plans etc.), summaries of documents that can't be shared in their entirety
 * Resources/Useful links
-* Technical documentation (Read SCALE AUTO)
+* Technical documentation (Read sCaLe aUtO)
 * Newsletter archive
 * Notable alumni
 * Documentation of outreach events
