@@ -1,1 +1,1 @@
-Welcome to the parallel-wikiverse wiki!
+For the time being, we're using ReadTheDocs for our wiki, please see the code portion of this repository.
