@@ -28,6 +28,8 @@
 
 [Rollertube & Polycord Belt Tutorial (1678)](https://www.youtube.com/watch?v=fYKsIe-yMrA)
 
+["best intake designs over the years"](https://www.chiefdelphi.com/forums/showthread.php?threadid=165075)
+
 ## Strategic Design
 
 [Effective FIRST Strategies (Team 1114 & Karthik Kanagasabapathy)](https://www.youtube.com/watch?v=sJOfH-lomEQ)
